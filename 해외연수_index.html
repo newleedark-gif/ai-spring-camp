@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사내 해외연수 프로그램 안내</title>
+    <!-- Tailwind CSS (별도의 CSS 파일 없이 바로 스타일링을 적용하기 위해 사용합니다) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 폰트 설정 (Pretendard 폰트를 사용하여 텍스트를 깔끔하게 보여줍니다) -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+    <style>
+        body {
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+        }
+        /* 버튼 클릭 시 살짝 눌리는 애니메이션 효과 */
+        .btn-active:active {
+            transform: scale(0.96);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <!-- 모바일 카드 컨테이너 -->
+    <div class="bg-white rounded-[2rem] shadow-2xl w-full max-w-sm overflow-hidden my-4">
+        
+        <!-- 카드 헤더 영역 (그라데이션 & 타이틀) -->
+        <div class="bg-gradient-to-br from-blue-500 to-teal-400 p-8 text-center text-white relative overflow-hidden">
+            <!-- 배경 장식용 원형 패턴 -->
+            <div class="absolute -top-10 -right-10 w-32 h-32 bg-white opacity-10 rounded-full"></div>
+            <div class="absolute -bottom-10 -left-10 w-24 h-24 bg-white opacity-10 rounded-full"></div>
+            
+            <div class="text-5xl mb-3 relative z-10">✈️</div>
+            <h1 class="text-2xl font-extrabold tracking-tight relative z-10 word-keep">
+                2026 임직원 해외연수
+            </h1>
+            <p class="text-sm font-medium mt-2 text-blue-50 relative z-10">
+                Refresh &amp; Level Up
+            </p>
+        </div>
+
+        <!-- 카드 본문 영역 (상세 정보) -->
+        <div class="p-7">
+            <p class="text-gray-600 text-sm leading-relaxed mb-6 text-center break-keep">
+                사내 사원들의 복지증진과 재충전을 위하여<br>특별한 해외연수를 진행합니다.
+            </p>
+
+            <!-- 정보 리스트 -->
+            <div class="space-y-3 mb-8">
+                <!-- 기간 -->
+                <div class="flex items-center justify-between bg-slate-50 p-4 rounded-2xl border border-slate-100">
+                    <div class="flex items-center gap-2">
+                        <span class="text-xl">🗓️</span>
+                        <span class="text-slate-500 text-sm font-semibold">기간</span>
+                    </div>
+                    <span class="text-slate-800 font-bold text-sm">2026년 4월 ~ 6월</span>
+                </div>
+                
+                <!-- 일정 -->
+                <div class="flex items-center justify-between bg-slate-50 p-4 rounded-2xl border border-slate-100">
+                    <div class="flex items-center gap-2">
+                        <span class="text-xl">⏱️</span>
+                        <span class="text-slate-500 text-sm font-semibold">일정</span>
+                    </div>
+                    <span class="text-slate-800 font-bold text-sm">9박 10일</span>
+                </div>
+
+                <!-- 경비지원 -->
+                <div class="flex items-center justify-between bg-blue-50 p-4 rounded-2xl border border-blue-100">
+                    <div class="flex items-center gap-2">
+                        <span class="text-xl">💳</span>
+                        <span class="text-blue-600 text-sm font-semibold">경비 지원</span>
+                    </div>
+                    <span class="text-blue-700 font-extrabold text-sm">1인당 1,000만원</span>
+                </div>
+            </div>
+
+            <!-- 신청 버튼 (링크 적용) -->
+            <a href="https://forms.gle/S6JJwADDkeFw655Q6" target="_blank" rel="noopener noreferrer" class="btn-active flex items-center justify-center gap-2 w-full bg-gray-900 hover:bg-black text-white font-bold py-4 rounded-2xl transition-all duration-200 shadow-lg shadow-gray-300 mb-6">
+                <span>신청서 바로가기</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+                </svg>
+            </a>
+
+            <!-- QR 코드 섹션 -->
+            <div class="border-t border-gray-100 pt-6 flex flex-col items-center">
+                <p class="text-xs text-gray-400 font-medium mb-3">또는 스마트폰 카메라로 QR을 스캔하세요</p>
+                <div class="p-2 bg-white rounded-xl border border-gray-200 shadow-sm inline-block">
+                    <!-- QR 코드 이미지 (QR 생성 API 활용) -->
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://forms.gle/S6JJwADDkeFw655Q6" 
+                         alt="신청서 QR 코드" 
+                         class="w-24 h-24 object-contain">
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+</body>
+</html>
